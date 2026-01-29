@@ -1,0 +1,11 @@
+stages:
+  download:
+    cmd: python stages/01_download.py
+    outs:
+      - download/clintox.csv.gz
+  build:
+    cmd: python stages/02_build.py
+    deps:
+      - download/clintox.csv.gz
+    outs:
+      - brick/data.parquet

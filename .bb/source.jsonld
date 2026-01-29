@@ -1,0 +1,10 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "ClinTox Dataset",
+  "url": "http://deepchem.io.s3-website-us-west-1.amazonaws.com/datasets/clintox.csv.gz",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "MoleculeNet",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Wu, Z., Ramsundar, B., Feinberg, E.N. et al. MoleculeNet: a benchmark for molecular machine learning. Chem. Sci. 9, 513–530 (2018)."
+}

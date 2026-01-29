@@ -1,0 +1,27 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string representing the molecule structure",
+      "dataType": "string"
+    },
+    {
+      "name": "FDA_APPROVED",
+      "@type": "schema:QuantitativeValue",
+      "description": "FDA approval status (1 = approved, 0 = not approved)",
+      "dataType": "integer"
+    },
+    {
+      "name": "CT_TOX",
+      "@type": "obo:OBI_0001927",
+      "description": "Clinical Trial Toxicity status (1 = failed clinical trials due to toxicity, 0 = did not fail due to toxicity)",
+      "dataType": "integer"
+    }
+  ]
+}

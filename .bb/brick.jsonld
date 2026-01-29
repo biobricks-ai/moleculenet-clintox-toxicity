@@ -1,0 +1,28 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "moleculenet-clintox-toxicity",
+  "description": "ClinTox is a dataset from MoleculeNet containing SMILES and binary labels for clinical trial toxicity and FDA approval status. It includes qualitative data of drugs approved by the FDA and those that have failed clinical trials for toxicity reasons.",
+  "keywords": ["toxicology", "chemistry", "clinical trials", "FDA", "drug discovery"],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateCreated": "2026-01-29",
+  "version": "1.0.0",
+  "creator": {"@type": "Organization", "name": "BioBricks.ai"},
+  "distribution": [{
+    "@type": "dcat:Distribution",
+    "name": "data.parquet",
+    "contentUrl": "brick/data.parquet",
+    "encodingFormat": "application/x-parquet"
+  }],
+  "measurementTechnique": "Clinical Trial Analysis",
+  "variableMeasured": [
+    {"@type": "PropertyValue", "name": "FDA_APPROVED"},
+    {"@type": "PropertyValue", "name": "CT_TOX"}
+  ]
+}
